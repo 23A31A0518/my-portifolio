@@ -1,0 +1,227 @@
+*
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'poopins',sans-serif;
+}
+body{
+    color: #ededed;
+}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+.logo{
+    position: relative;
+    font-size: 25px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+.navbar a {
+ display: inline-block;
+ font-size: 25px;
+ color:#fff ;
+ text-decoration: none;
+ font-weight: 500;
+ margin-left: 35px;
+ transition: .3s;
+}
+.navbar a:hover{
+    color:#0ef;
+    
+}
+.home{
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 100vh;
+    background: linear-gradient(rgb(23, 23, 23),rgb(108, 103, 103));
+    background-size: cover;
+    align-items: center;
+    padding: 70px 10% 0;
+}
+.homecontent{
+    max-width: 600px;
+
+}
+.homecontent h1{
+    font-size: 56px;
+    font-weight: 700;
+    margin: -3px 0;
+
+}
+.homecontent p{
+    font-size: 20px;
+
+}
+.about{
+    display: flex;
+    justify-content: center;
+    shape-margin: circle;
+}
+.block1{
+    
+    display: flex;
+    position: relative;
+}
+.block2 img{
+    border-style: double;
+    margin-left: 10%;
+    border-radius: 1000px;
+}
+.education h1{
+    color:#0ef;
+    padding-left: 2%;
+}
+table{
+   
+    text-align: center;
+   
+}
+.education{
+    padding: 50px 0;
+    background-color: rgb(108, 103, 103);
+}
+h2{
+color: #fff;
+}
+.intrests{
+    padding: 50px 0;
+    background-color: rgb(108, 103, 103);
+   display:block;
+   margin-bottom: 50px;
+    
+}
+.card{
+    background-color: burlywood;
+    margin-top: 60px;
+}
+.intrests h2{
+    padding-left: 2%;
+    color: #0ef;
+}
+.certificates{
+    padding:50px 0 ;
+    background-color: rgb(108, 103, 103);
+    color: #0ef;
+    
+    display:block;
+}
+.certificates img{
+    margin-top: 60px;
+}
+.card div{
+    background-color:  honeydew;
+    padding: 40px;
+    font-size: 13px;
+    font-weight: 300;
+    border-radius: 10px;
+    transition: background 0.5s, transform 0.5s;
+}
+
+.card div:hover{
+    background: orchid;
+    transform: translateY(-10px);
+    cursor: pointer;
+}
+.contact{
+     background-color: rgb(108, 103, 103);
+     padding: 80px 0;
+     
+  
+}
+.contact-title {
+    color: #0ef;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+.contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ededed;
+    font-size: 1.1rem;
+}
+.contact-item i {
+    color: #0ef;
+    font-size: 1.5rem;
+}
+.social-icons {
+    margin-bottom: 40px;
+}
+.social-link {
+    display: inline-block;
+    margin: 0 15px;
+    color: #ededed;
+    font-size: 2rem;
+    transition: color 0.3s ease;
+}
+.social-link:hover {
+    color: #0ef;
+}
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+.contact-form h3 {
+    color: #0ef;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+.contact-form .form-control {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid #0ef;
+    color: #ededed;
+    margin-bottom: 15px;
+}
+.contact-form .form-control::placeholder {
+    color: #ccc;
+}
+.contact-form .form-control:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: #0ef;
+    box-shadow: 0 0 0 0.2rem rgba(0, 238, 255, 0.25);
+}
+.contact-form .btn-info {
+    background-color: #0ef;
+    border-color: #0ef;
+    padding: 12px 30px;
+    font-weight: bold;
+}
+.contact-form .btn-info:hover {
+    background-color: #00b8d4;
+    border-color: #00b8d4;
+}
+footer{
+    text-align: center;
+    background-color: darkgray;
+    padding: 20px 0;
+    color: #333;
+    font-weight: bold;
+}
+button{
+    margin-top: 10px;
+}
+.certificates img:hover{
+    background: #fff;
+    transform: translateY(-15px);
+    cursor:pointer;
+}
